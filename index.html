@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSS | Offer Letter Portal</title>
+<title>OfferFlow | OFFER LETTER MANAGEMENT</title>
 <style>
 :root{font-family:Inter,Arial,sans-serif;color:#172033;background:#f4f6fa}
 *{box-sizing:border-box}
@@ -56,14 +56,14 @@ th{color:#667085}
 <div id="login" class="main" style="max-width:460px;padding-top:10vh">
   <div class="card">
     <div class="brand" style="color:#172033">
-      DATA STATIC SOLUTION
-      <small style="color:#667085">HR MANAGEMENT</small>
+      OFFERFLOW
+      <small style="color:#667085">HR DOCUMENTS</small>
     </div>
-    <h1>Offer Letter Portal</h1>
+    <h1>OFFER LETTER MANAGEMENT</h1>
     <p class="muted">Sign in with your authorized administrator account.</p>
     <form id="loginForm">
       <label>Email</label>
-      <input id="email" type="email" required value="mweird007@gmail.com">
+      <input id="email" type="email" required <input id="email" type="email" required>
       <label>Password</label>
       <input id="password" type="password" required>
       <button class="btn" style="width:100%">Sign in</button>
@@ -75,8 +75,8 @@ th{color:#667085}
 <div id="app" class="shell hidden">
   <aside class="side">
     <div class="brand">
-      DATA STATIC SOLUTION
-      <small>OFFER LETTER PORTAL</small>
+      OFFERFLOW
+      <small>OFFER LETTER MANAGEMENT</small>
     </div>
     <div class="nav">
       <button class="active" data-page="dashboard">Dashboard</button>
@@ -103,7 +103,7 @@ th{color:#667085}
         <div class="card stat">Output format<strong>Word (.docx)</strong></div>
       </div>
       <div class="card">
-        <h2>Welcome to DSS Offer Letter Generator</h2>
+        <h2>Welcome to OfferFlow</h2>
         <p class="muted">Create one letter manually or upload an Excel/CSV file to generate multiple editable Word documents.</p>
         <div class="row">
           <button class="btn" data-go="single">Create a letter</button>
@@ -563,7 +563,7 @@ $('downloadSample').onclick = () => {
 
   downloadBlob(
     new Blob([csv], { type: 'text/csv' }),
-    'DSS_Offer_Letter_Sample.csv'
+    'OfferFlow_Sample.csv'
   );
 };
 
@@ -657,7 +657,7 @@ $('generateBulk').onclick = async () => {
   try {
     if (ok) {
       const blob = await zip.generateAsync({ type: 'blob' });
-      downloadBlob(blob, 'DSS_Offer_Letters.zip');
+      downloadBlob(blob, 'OfferFlow_Letters.zip');
     }
 
     const report =
